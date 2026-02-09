@@ -1,0 +1,61 @@
+# =====================
+# .NET / Visual Studio
+# =====================
+
+# Build results
+bin/
+obj/
+[Bb]in/
+[Bb]uild/
+[Oo]bj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# VS Code / Rider
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+ehthumbs.db
+
+# Logs
+*.log
+
+# NuGet
+*.nupkg
+
+# Test results
+TestResults/
+coverage/
+*.coverage
+*.coveragexml
+
+# Publish outputs
+publish/
+app.publish/
+
+# ASP.NET Core
+appsettings.Development.json
+appsettings.Local.json
+
+# Environment variables
+.env
+
+# Azure / IIS
+.azure/
+iisexpress/
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
